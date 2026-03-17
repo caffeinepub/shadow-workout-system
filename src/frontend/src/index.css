@@ -1,0 +1,88 @@
+@import url("https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Shadow dark base */
+    --background: 0.08 0.015 290;
+    --foreground: 0.95 0.02 290;
+    --card: 0.11 0.02 285;
+    --card-foreground: 0.95 0.02 290;
+    --popover: 0.13 0.025 285;
+    --popover-foreground: 0.95 0.02 290;
+    /* Purple primary */
+    --primary: 0.62 0.22 295;
+    --primary-foreground: 0.98 0.005 290;
+    --secondary: 0.15 0.03 285;
+    --secondary-foreground: 0.9 0.04 290;
+    --muted: 0.14 0.02 285;
+    --muted-foreground: 0.55 0.05 290;
+    --accent: 0.55 0.25 300;
+    --accent-foreground: 0.98 0.005 290;
+    --destructive: 0.58 0.22 25;
+    --destructive-foreground: 0.98 0.005 290;
+    --border: 0.22 0.06 290;
+    --input: 0.18 0.04 290;
+    --ring: 0.62 0.22 295;
+    --chart-1: 0.62 0.22 295;
+    --chart-2: 0.55 0.25 300;
+    --chart-3: 0.7 0.18 290;
+    --chart-4: 0.45 0.28 310;
+    --chart-5: 0.75 0.15 285;
+    --sidebar: 0.1 0.02 285;
+    --sidebar-foreground: 0.95 0.02 290;
+    --sidebar-primary: 0.62 0.22 295;
+    --sidebar-primary-foreground: 0.98 0.005 290;
+    --sidebar-accent: 0.15 0.03 285;
+    --sidebar-accent-foreground: 0.9 0.04 290;
+    --sidebar-border: 0.22 0.06 290;
+    --sidebar-ring: 0.62 0.22 295;
+
+    /* Custom glow vars */
+    --glow-purple: oklch(0.62 0.22 295);
+    --glow-red: oklch(0.58 0.22 25);
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Rajdhani", sans-serif;
+    min-height: 100dvh;
+  }
+}
+
+@layer utilities {
+  .glow-purple {
+    box-shadow: 0 0 12px oklch(0.62 0.22 295 / 0.6), 0 0 30px
+      oklch(0.62 0.22 295 / 0.2);
+  }
+  .glow-purple-lg {
+    box-shadow: 0 0 20px oklch(0.62 0.22 295 / 0.7), 0 0 60px
+      oklch(0.62 0.22 295 / 0.3), inset 0 0 20px oklch(0.62 0.22 295 / 0.05);
+  }
+  .glow-red {
+    box-shadow: 0 0 12px oklch(0.58 0.22 25 / 0.6), 0 0 30px
+      oklch(0.58 0.22 25 / 0.2);
+  }
+  .text-glow-purple {
+    text-shadow: 0 0 10px oklch(0.62 0.22 295 / 0.9), 0 0 30px
+      oklch(0.62 0.22 295 / 0.5);
+  }
+  .text-glow-purple-lg {
+    text-shadow: 0 0 15px oklch(0.62 0.22 295 / 1), 0 0 40px
+      oklch(0.62 0.22 295 / 0.7), 0 0 80px oklch(0.62 0.22 295 / 0.3);
+  }
+  .border-glow {
+    border: 1px solid oklch(0.62 0.22 295 / 0.5);
+  }
+  .border-glow-red {
+    border: 1px solid oklch(0.58 0.22 25 / 0.5);
+  }
+}
